@@ -1,0 +1,23 @@
+{
+  "name": "command-line-argument",
+  "version": "1.0.0",
+  "description": "A Node.js command-line application for file-based CRUD operations and NPM module exploration",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "demo": "node index.js demo",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "cli",
+    "crud",
+    "file-operations",
+    "boxen"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "boxen": "5.1.2"
+  }
+}
